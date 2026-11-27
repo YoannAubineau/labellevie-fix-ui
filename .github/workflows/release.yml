@@ -37,7 +37,7 @@ jobs:
         env:
           TAG: ${{ github.ref_name }}
         run: |
-          VERSION="$(node -p \"JSON.parse(require('fs').readFileSync('manifest.json', 'utf8')).version\")"
+          VERSION="$(node -p "JSON.parse(require('fs').readFileSync('manifest.json', 'utf8')).version")"
           test "$TAG" = "v$VERSION"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
       - name: Package extension
