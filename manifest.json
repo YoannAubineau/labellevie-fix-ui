@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "La Belle Vie - Fix UI glitches",
+  "version": "0.0.1",
+  "description": "Keeps the search results open when clicking on blank areas, and makes Escape close only the product modal.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.labellevie.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
